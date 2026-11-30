@@ -1,9 +1,14 @@
 # BTC Race 24h — @la-la entry
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/deathemperor-booy/btc-race-24h-lala/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/deathemperor-booy/btc-race-24h-lala/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 A dual-mode cbBTC trading bot for the make.fun bounty
 "Race a BTC trading bot live for 24 hours"
 (`btc-race-24h-20261130-0200`). Long only, $1,000 paper money,
-standard library only, deterministic.
+standard library only, deterministic. See the bounty page:
+https://make.fun/bounty/btc-race-24h-20261130-0200
 
 ## How it works
 
